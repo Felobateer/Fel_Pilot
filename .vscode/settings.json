@@ -1,0 +1,21 @@
+{
+  "sqltools.connections": [
+    {
+      "pgOptions": {
+        "max": 10,
+        "connectionTimeoutMillis": 2000,
+        "idleTimeoutMillis": 30000
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "PGHOST",
+      "database": "telematics_db",
+      "username": "postgres",
+      "password": "newpassword",
+      "connectionTimeout": 30
+    }
+  ]
+}
